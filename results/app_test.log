@@ -1,0 +1,3 @@
+Flask unavailable; shared application logic and HTML tests passed
+{'score': 0.5129940374521204, 'threshold': 0.2, 'model': 'Logistic Regression', 'action': 'Additional appraisal recommended', 'warnings': []}
+HTTP GET and POST passed via local server (stdlib fallback).

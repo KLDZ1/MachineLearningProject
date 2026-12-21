@@ -1,0 +1,8 @@
+Split/audit {'source_sha256': '9574730b03aba241d899c4a97511c5061b19358fab89510774fb6c24168345c4', 'original_rows': 53940, 'original_missing': 0, 'exact_duplicate_rows': 146, 'nonpositive_dimension_rows': 20, 'sample_rows': 15000, 'identical_feature_rows_in_sample': 11, 'train_missing_after_cleaning': 7, 'splits': {'train': {'rows': 8999, 'positive': 2406, 'negative': 6593}, 'validation': {'rows': 3001, 'positive': 803, 'negative': 2198}, 'test': {'rows': 3000, 'positive': 802, 'negative': 2198}}}
+Baseline {} validation cost 4015 threshold 0.5
+KNN {'model__n_neighbors': 75} validation cost 281 threshold 0.19
+Naive Bayes {'model__var_smoothing': 1e-11} validation cost 380 threshold 0.08
+Decision Tree {'model__max_depth': 5, 'model__min_samples_leaf': 10} validation cost 294 threshold 0.08
+Random Forest {'model__max_depth': 12, 'model__min_samples_leaf': 5} validation cost 239 threshold 0.05
+Logistic Regression {'model__C': 10} validation cost 205 threshold 0.2
+FINAL Logistic Regression 0.2 {'threshold': 0.2, 'accuracy': 0.9446666666666667, 'precision': 0.8319415448851775, 'recall': 0.9937655860349127, 'f1': 0.9056818181818181, 'roc_auc': 0.9947702400050827, 'brier': 0.02611428145546835, 'tn': 2037, 'fp': 161, 'fn': 5, 'tp': 797, 'cost': 186} seconds 40.13

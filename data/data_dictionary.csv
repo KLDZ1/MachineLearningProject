@@ -1,0 +1,14 @@
+name,role,type,meaning
+carat,input,numeric,Weight in carats
+cut,input,ordinal,Fair to Ideal (0 to 4)
+color,input,ordinal,J to D (0 to 6)
+clarity,input,ordinal,I1 to IF (0 to 7)
+depth,input,numeric,Total depth percentage
+table,input,numeric,Table width relative to widest point percent
+x,input,numeric,Length mm
+y,input,numeric,Width mm
+z,input,numeric,Depth mm
+price,excluded,numeric,Recorded USD price; used only to construct target
+volume_proxy,engineered,numeric,Product x*y*z in cubic mm; bounding-box proxy not true volume
+roundness,engineered,numeric,Min(x;y)/max(x;y); horizontal symmetry ratio
+high_value,target,binary,1 if price >= 5000 USD else 0

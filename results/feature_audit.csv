@@ -1,0 +1,12 @@
+,missing_train,min_train,max_train,iqr_outliers_train
+carat,0,0.2,3.65,278
+cut,0,0.0,4.0,0
+color,0,0.0,6.0,0
+clarity,0,0.0,7.0,0
+depth,0,51.0,71.6,433
+table,0,50.0,79.0,127
+x,1,3.81,9.66,6
+y,1,3.78,9.63,5
+z,2,2.24,31.8,4
+volume_proxy,2,32.260032,838.5024000000001,234
+roundness,1,0.6638418079096046,1.0,337

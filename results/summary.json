@@ -1,0 +1,53 @@
+{
+  "source_sha256": "9574730b03aba241d899c4a97511c5061b19358fab89510774fb6c24168345c4",
+  "original_rows": 53940,
+  "original_missing": 0,
+  "exact_duplicate_rows": 146,
+  "nonpositive_dimension_rows": 20,
+  "sample_rows": 15000,
+  "identical_feature_rows_in_sample": 11,
+  "train_missing_after_cleaning": 7,
+  "splits": {
+    "train": {
+      "rows": 8999,
+      "positive": 2406,
+      "negative": 6593
+    },
+    "validation": {
+      "rows": 3001,
+      "positive": 803,
+      "negative": 2198
+    },
+    "test": {
+      "rows": 3000,
+      "positive": 802,
+      "negative": 2198
+    }
+  },
+  "selected_features": [
+    "carat",
+    "color",
+    "x",
+    "y",
+    "z",
+    "volume_proxy"
+  ],
+  "scratch": {
+    "samples": 300,
+    "probability_matches": 300,
+    "prediction_matches": 300,
+    "boundary_ties": 0,
+    "non_tied_matches": 300,
+    "non_tied_samples": 300
+  },
+  "winner": "Logistic Regression",
+  "threshold": 0.2,
+  "validation_cost": 205,
+  "error_analysis": {
+    "near_cutoff_rows": 219,
+    "near_cutoff_errors": 91,
+    "other_rows": 2781,
+    "other_errors": 75
+  },
+  "runtime_seconds": 38.42
+}
